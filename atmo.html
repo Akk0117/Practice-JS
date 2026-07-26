@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <button id = 'showmodal'>Add user+</button>
+
+        
+            <button id = 'deletemodal'>Delete user</button>
+            </div>
+
+            <div>
+                <div  id ='modal2' class="modal">
+                    <input id = 'inpId' type="number" placeholder="enter id">
+
+                    <button id = 'delBtn'>Delete</button>
+                </div>
+            </div>
+    </header>
+    
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Add User</h2>
+
+            <input id = 'name'type="text" placeholder="Name">
+
+            <input id="age" placeholder="Age">
+
+            <input id="city" placeholder="City">
+
+            <label>
+                <input id = "isAdmin", type="checkbox">
+                Admin
+            </label>
+
+            <button id="savebtn">Save</button>
+            <button id="closeModal">Cancel</button>
+
+        </div>
+        
+        
+    </div>
+    <h1>Admin panel</h1>
+
+    <div>
+        <button id = 'findbtn'>Find User</button>
+        <input id = 'inpId2'    placeholder="Input name or id">
+        
+        <button>clear</button>
+
+        <button id = 'ageBtn'>Get adult users</button>
+        <button id = "PrintUs">Get all users</button>
+    </div>
+
+    <table>
+        <theader>
+                <th>id</th>
+                <th>name</th>
+                <th>age</th>
+                <th>city</th>
+                <th>admin</th>
+        </theader>
+        <tbody id="TBODY">
+
+        </tbody>        
+    </table>
+
+    <script src="main.js"></script>
+</body>
+</html>
